@@ -361,8 +361,6 @@ This project was completed as part of the CodSoft Data Science Internship, provi
 
 </div>
 
----
-
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Predict+with+Data.;Learn+through+Experimentation.;Build+with+Machine+Learning."/>
