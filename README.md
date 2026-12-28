@@ -66,8 +66,6 @@ The objective is to transform advertising data into predictive insights that can
 | Newspaper | 0.3 | 114.0 | 30.55 |
 | Sales | 1.6 | 27.0 | 15.13 |
 
----
-
 ## 03 — Machine Learning Pipeline
 
 <sub>FROM RAW DATA TO PREDICTIVE INTELLIGENCE</sub>
