@@ -301,8 +301,6 @@ python sales_prediction.py
 - Data Visualization
 - Predictive Analytics
 
----
-
 ## 14 — Internship Information
 
 <div align="center">
