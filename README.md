@@ -95,8 +95,6 @@ flowchart TD
     style M fill:#4c1d95,color:#fff,stroke:#c4b5fd
 ```
 
----
-
 ## 04 — Exploratory Data Analysis
 
 <sub>UNDERSTANDING ADVERTISING PATTERNS</sub>
