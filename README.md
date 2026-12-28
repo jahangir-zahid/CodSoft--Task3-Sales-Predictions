@@ -21,8 +21,6 @@
 
 </div>
 
----
-
 ## 01 — Project Overview
 
 Sales Prediction Using Python is a machine learning project developed as **Task 4 of the CodSoft Data Science Internship**.
