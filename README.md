@@ -122,8 +122,6 @@ The dataset was explored using statistical analysis and visualizations to unders
 
 </div>
 
----
-
 ## 05 — Regression Models
 
 <sub>MODEL DEVELOPMENT / PERFORMANCE COMPARISON</sub>
