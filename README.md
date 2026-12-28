@@ -9,6 +9,7 @@
 <br/><br/>
 
 <img src="https://img.shields.io/badge/PROJECT-SALES%20PREDICTION-7C3AED?style=for-the-badge&labelColor=17122B"/>
+
 <img src="https://img.shields.io/badge/INTERNSHIP-CODSOFT-A78BFA?style=for-the-badge&labelColor=17122B"/>
 
 <br/><br/>
