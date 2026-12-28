@@ -162,8 +162,6 @@ Model explains approximately 95.9% of the variation in sales on the test dataset
 
 Gradient Boosting achieved the highest test R² score and lowest MAE and RMSE among the three models.
 
----
-
 ## 06 — Understanding Evaluation Metrics
 
 | Metric | Explanation | Ideal Direction |
