@@ -35,8 +35,6 @@ Using regression algorithms, the project predicts sales based on advertising bud
 
 The objective is to transform advertising data into predictive insights that can support business decision-making.
 
----
-
 ## 02 — Dataset Intelligence
 
 <sub>DATASET PROFILE / ADVERTISING ANALYTICS</sub>
