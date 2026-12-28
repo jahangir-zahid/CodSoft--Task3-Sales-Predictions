@@ -198,8 +198,6 @@ These examples demonstrate how the trained model estimates sales using different
 
 </div>
 
----
-
 ## 09 — Key Findings
 
 <sub>DATA-DRIVEN OBSERVATIONS</sub>
