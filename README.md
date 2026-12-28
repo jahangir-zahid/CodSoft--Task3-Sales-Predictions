@@ -173,8 +173,6 @@ Gradient Boosting achieved the highest test R² score and lowest MAE and RMSE am
 
 These metrics provide a broader understanding of prediction quality rather than relying on a single performance measure.
 
----
-
 ## 07 — Sample Predictions
 
 <sub>TESTING THE MODEL WITH NEW ADVERTISING BUDGETS</sub>
