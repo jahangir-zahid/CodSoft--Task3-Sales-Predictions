@@ -224,8 +224,6 @@ The results suggest that businesses should investigate the potential of TV and r
 
 However, feature importance and predictive relationships do not establish causal effects. Actual budget decisions should also consider campaign costs, profit margins, and further validation.
 
----
-
 ## 10 — Technology Stack
 
 <div align="center">
