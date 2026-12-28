@@ -190,8 +190,6 @@ These metrics provide a broader understanding of prediction quality rather than 
 
 These examples demonstrate how the trained model estimates sales using different advertising expenditure combinations.
 
----
-
 ## 08 — Model Results Visualization
 
 <div align="center">
