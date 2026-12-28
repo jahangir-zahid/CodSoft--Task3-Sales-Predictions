@@ -259,8 +259,6 @@ CodSoft-Task4-SalesPrediction/
 └── README.md
 ```
 
----
-
 ## 12 — Installation & Execution
 
 ### Step 01 — Clone Repository
@@ -287,8 +285,6 @@ pip install pandas numpy matplotlib seaborn scikit-learn
 python sales_prediction.py
 ```
 
----
-
 ## 13 — Skills Demonstrated
 
 - Data Cleaning and Preparation
@@ -312,8 +308,6 @@ python sales_prediction.py
 </div>
 
 This project was completed as part of the CodSoft Data Science Internship, providing practical experience in developing and evaluating machine learning regression models.
-
----
 
 ## 15 — Developer
 
