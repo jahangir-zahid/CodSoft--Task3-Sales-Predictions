@@ -13,6 +13,8 @@
 
 <img src="https://skillicons.dev/icons?i=python,numpy,pandas,sklearn"/>
 
+<br/>
+
 **Forecasting product sales through advertising expenditure and machine learning.**
 
 </div>
