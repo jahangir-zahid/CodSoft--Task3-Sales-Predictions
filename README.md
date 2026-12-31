@@ -8,6 +8,8 @@
 
 <img src="https://img.shields.io/badge/INTERNSHIP-CODSOFT-A78BFA?style=for-the-badge&labelColor=17122B"/>
 
+<br/>
+
 <img src="https://skillicons.dev/icons?i=python,numpy,pandas,sklearn"/>
 
 **Forecasting product sales through advertising expenditure and machine learning.**
