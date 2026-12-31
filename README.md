@@ -2,8 +2,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=35&duration=3500&pause=1000&color=A78BFA&center=true&vCenter=true&width=800&height=65&lines=SALES+PREDICTION;PREDICTIVE+ANALYTICS;MACHINE+LEARNING+LAB" />
 
-<br/>
-
 <sub>DATA SCIENCE PROJECT / CODSOFT INTERNSHIP / TASK 04</sub>
 
 <br/><br/>
