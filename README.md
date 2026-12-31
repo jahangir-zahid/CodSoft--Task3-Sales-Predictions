@@ -4,17 +4,11 @@
 
 <sub>DATA SCIENCE PROJECT / CODSOFT INTERNSHIP / TASK 04</sub>
 
-<br/><br/>
-
 <img src="https://img.shields.io/badge/PROJECT-SALES%20PREDICTION-7C3AED?style=for-the-badge&labelColor=17122B"/>
 
 <img src="https://img.shields.io/badge/INTERNSHIP-CODSOFT-A78BFA?style=for-the-badge&labelColor=17122B"/>
 
-<br/><br/>
-
 <img src="https://skillicons.dev/icons?i=python,numpy,pandas,sklearn"/>
-
-<br/>
 
 **Forecasting product sales through advertising expenditure and machine learning.**
 
